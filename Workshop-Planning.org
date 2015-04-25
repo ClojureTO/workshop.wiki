@@ -1,31 +1,28 @@
-* Workshop planning
+# Workshop planning
 
-** Structure
+## Structure
 
-- Structured with 30 minute chunks, with a clear explanation of what
-  people are about to do.
-  + present some code, explain what it does, show the result, have
-    people either fiddle with it to make it do something different; or
-    write something similar
+* Structured with 30 minute chunks, with a clear explanation of what people are about to do.
+   * present some code, 
+   * explain what it does, 
+   * show the result, 
+   * have people either fiddle with it to make it do something different; or write something similar
 
-- Show and tell 
+* Show and tell 
 
-  This speaks to other stuff like making forking and committing part
-  of the way this works.
+This speaks to other stuff like making forking and committing part of the way this works.
 
-  Have repos availabile for each project
+Have repos availabile for each project
 
-- Use Gorilla REPL
+* Use [Gorilla REPL](http://gorilla-repl.org/)
 
-** Content
+   * Content
 
-*** Clojure Distilled
+      * Clojure Distilled (make slides, use Gorilla)
 
-*** Robocode
+      * [Robocode](https://github.com/joegallo/robots/tree/master/src/robots)
 
-https://github.com/joegallo/robots/tree/master/src/robots
-
-*** Quill/Game
+      * [Quil](https://github.com/quil/quil)/Game
 
 First session, something very small
 - mine ClojureBridge
@@ -38,12 +35,12 @@ First session, something very small
 Recommendation engine
 
 - piping data through a series of components
-  + core.async
+  + [core.async](https://github.com/clojure/core.async)
   + java concurrent queue
 
 Everyone makes a component
 
-- use com.stuartsierra.component to demo
+- use [com.stuartsierra.component](https://github.com/stuartsierra/component) to demo
 - help people make one
 
 Wire them together at the end
