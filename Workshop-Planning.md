@@ -12,7 +12,7 @@ Show and tell
 * Use [Gorilla REPL](http://gorilla-repl.org/)
 
 ## Content
-Clojure Distilled (make slides, use Gorilla)
+* Clojure Distilled (make slides, use Gorilla)
 * [Robocode](http://robocode.sourceforge.net/)
    * [joegallo/robots](https://github.com/joegallo/robots) clojure wrapper
 * [Quil](https://github.com/quil/quil)/Game
