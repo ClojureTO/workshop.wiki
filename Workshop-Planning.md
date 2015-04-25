@@ -1,5 +1,3 @@
-# Workshop planning
-
 ## Structure
 
 * Structured with 30 minute chunks, with a clear explanation of what people are about to do.
