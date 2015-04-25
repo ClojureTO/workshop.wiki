@@ -14,24 +14,19 @@ Show and tell
 ## Content
 Clojure Distilled (make slides, use Gorilla)
 * [Robocode](http://robocode.sourceforge.net/)
-   * [joegallo/robots](https://github.com/joegallo/robots/tree/master/src/robots) clojure wrapper
+   * [joegallo/robots](https://github.com/joegallo/robots) clojure wrapper
 * [Quil](https://github.com/quil/quil)/Game
-
-First session, something very small
-* mine ClojureBridge
-* use early examples from Generative Art
-
-Pong
+   * First session, something very small
+      * mine ClojureBridge
+      * use early examples from Generative Art
+   * Pong
 * Component based system
-
-Recommendation engine
-* piping data through a series of components
-   * [core.async](https://github.com/clojure/core.async)
-   * java concurrent queue
-
-Everyone makes a component
-* use [com.stuartsierra.component](https://github.com/stuartsierra/component) to demo
-* help people make one
-
-Wire them together at the end
+   * Recommendation engine
+   * piping data through a series of components
+      * [core.async](https://github.com/clojure/core.async)
+      * java concurrent queue
+   * Everyone makes a component
+      * use [com.stuartsierra.component](https://github.com/stuartsierra/component) to demo
+      * help people make one
+   * Wire them together at the end
 
