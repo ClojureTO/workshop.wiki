@@ -12,9 +12,9 @@ Show and tell
 * Use [Gorilla REPL](http://gorilla-repl.org/)
 
 ## Content
-* Clojure Distilled (make slides, use Gorilla)
-      * [Robocode](https://github.com/joegallo/robots/tree/master/src/robots)
-      * [Quil](https://github.com/quil/quil)/Game
+Clojure Distilled (make slides, use Gorilla)
+* [Robocode](https://github.com/joegallo/robots/tree/master/src/robots)
+* [Quil](https://github.com/quil/quil)/Game
 
 First session, something very small
 * mine ClojureBridge
