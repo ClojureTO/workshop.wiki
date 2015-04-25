@@ -13,7 +13,8 @@ Show and tell
 
 ## Content
 Clojure Distilled (make slides, use Gorilla)
-* [Robocode](https://github.com/joegallo/robots/tree/master/src/robots)
+* [Robocode](http://robocode.sourceforge.net/)
+   * [joegallo/robots](https://github.com/joegallo/robots/tree/master/src/robots) clojure wrapper
 * [Quil](https://github.com/quil/quil)/Game
 
 First session, something very small
