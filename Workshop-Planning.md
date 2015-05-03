@@ -13,15 +13,17 @@ Show and tell
 
 ## Content
 * Clojure Distilled (make slides, use Gorilla)
-* [Robocode](http://robocode.sourceforge.net/)
+* Robots
+   * [Robocode](http://robocode.sourceforge.net/)
    * [joegallo/robots](https://github.com/joegallo/robots) clojure wrapper
+   * [krajj7/BotHack](https://github.com/krajj7/BotHack)
 * [Quil](https://github.com/quil/quil)/Game
    * First session, something very small
       * mine ClojureBridge
       * use early examples from Generative Art
    * Pong
 * Component based system
-   * Recommendation engine
+   * Recommendation engine, sentiment analysis, something like that
    * piping data through a series of components
       * [core.async](https://github.com/clojure/core.async)
       * java concurrent queue
